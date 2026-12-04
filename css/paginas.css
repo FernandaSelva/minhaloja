@@ -1,0 +1,143 @@
+/* Personalização visual dos elementos já existentes no projeto. */
+:root {
+  --loja-fundo: #f5eee7;
+  --loja-terracota: #a95f4b;
+  --loja-vinho: #513b36;
+  --loja-oliva: #77745b;
+  --loja-branco: #fffdf9;
+}
+.loja {
+  color: var(--cor-preto);
+  background: var(--loja-branco);
+}
+.loja-cabecalho {
+  background: var(--loja-branco);
+}
+.marca-loja {
+  color: var(--loja-vinho);
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.marca-loja span {
+  color: var(--loja-terracota);
+}
+.loja .menu a {
+  color: var(--loja-vinho);
+  text-decoration: none;
+}
+.loja .menu a:hover {
+  color: var(--loja-terracota);
+}
+.loja .botao--login,
+.loja .botao--assinar {
+  background-color: var(--loja-oliva);
+}
+.loja .botao--login:hover,
+.loja .botao--assinar:hover {
+  background-color: var(--loja-vinho);
+}
+.loja .botao--principal {
+  border-radius: 4px;
+  background-color: var(--loja-terracota);
+}
+.loja .botao--principal:hover {
+  background-color: var(--loja-vinho);
+}
+.chamada-loja {
+  background-color: var(--loja-terracota);
+}
+.chamada-loja .chamada__titulo {
+  text-shadow: 1px 1px var(--loja-vinho);
+}
+.layout-depoimento {
+  background-color: var(--loja-fundo);
+}
+.depoimento > blockquote::before {
+  color: #d6c0b4;
+}
+.layout-planos {
+  background-color: var(--loja-branco);
+}
+.plano {
+  border-color: var(--cor-cinza-claro);
+  background: var(--loja-branco);
+}
+.plano__cabecalho {
+  background-color: var(--loja-vinho);
+  color: var(--loja-branco);
+}
+.plano__preco {
+  color: var(--loja-terracota);
+  font-weight: bold;
+}
+.plano__caracteristicas > li {
+  padding: 5px 0;
+}
+.plano--mais-popular::after {
+  background-color: var(--loja-terracota);
+}
+.layout-rodape {
+  background-color: var(--loja-vinho);
+}
+.layout-rodape a {
+  color: #f3d5c8;
+}
+.pagina-interna {
+  min-height: calc(100vh - 140px);
+  padding: 40px 0;
+  background: var(--loja-fundo);
+}
+.cartao {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 25px;
+  border: 1px solid var(--cor-cinza-claro);
+  background: var(--loja-branco);
+}
+.cartao h1 {
+  margin-top: 0;
+  color: var(--loja-vinho);
+  font-size: 2.6rem;
+  font-weight: normal;
+}
+.cartao__descricao {
+  color: #625854;
+  line-height: 1.5;
+}
+.campo:focus {
+  outline: 2px solid var(--loja-terracota);
+}
+.mensagem-formulario {
+  min-height: 2rem;
+  color: var(--loja-oliva);
+  text-align: center;
+}
+.painel-resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.painel-resumo__item {
+  padding: 16px;
+  border: 1px solid var(--cor-cinza-claro);
+  background: var(--loja-fundo);
+}
+.painel-resumo__item strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--loja-terracota);
+}
+.link-voltar {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--loja-terracota);
+}
+@media (max-width: 991px) {
+  .loja .menu {
+    background: var(--loja-branco);
+    border-color: var(--cor-borda-menu);
+  }
+}

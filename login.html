@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minha conta | Viva Moda</title>
+    <link rel="stylesheet" href="css/bootstrap-grid.min.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/componentes.css" />
+    <link rel="stylesheet" href="css/paginas.css" />
+  </head>
+  <body class="loja">
+    <header class="layout-cabecalho">
+      <div class="container">
+        <nav class="navegacao navegacao--assinatura">
+          <a class="marca-loja" href="index.html">VIVA<span>MODA</span></a>
+        </nav>
+      </div>
+    </header>
+    <main class="pagina-interna">
+      <div class="container">
+        <section class="cartao" aria-labelledby="titulo-login">
+          <p class="etiqueta">BEM-VINDA DE VOLTA</p>
+          <h1 id="titulo-login">Entre na sua conta</h1>
+          <p class="cartao__descricao">
+            Acompanhe seus pedidos e encontre seus favoritos.
+          </p>
+          <form id="form-login" novalidate>
+            <div class="grupo-entrada">
+              <label for="email">E-mail</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                class="campo"
+                autocomplete="username"
+                required
+              />
+            </div>
+            <div class="grupo-entrada">
+              <label for="senha">Senha</label
+              ><input
+                id="senha"
+                name="senha"
+                type="password"
+                class="campo"
+                autocomplete="current-password"
+                required
+              />
+            </div>
+            <div class="acao-formulario">
+              <button class="botao botao--principal" type="submit">
+                Entrar
+              </button>
+            </div>
+            <p
+              id="mensagem-login"
+              class="mensagem-formulario"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <p class="cartao__descricao">
+            Ainda não tem cadastro?
+            <a class="link-voltar" href="assine.html">Crie sua conta</a>
+          </p>
+          <a class="link-voltar" href="index.html">← Voltar para a loja</a>
+        </section>
+      </div>
+    </main>
+    <footer class="layout-rodape loja-rodape">
+      <div class="container">
+        <p>
+          Desenvolvedora: Fernanda ·
+          <a href="mailto:fernanda.sellvs@gmail.com"
+            >fernanda.sellvs@gmail.com</a
+          >
+        </p>
+        <p>&copy; 2026 Viva Moda</p>
+      </div>
+    </footer>
+    <script src="javascripts/login.js"></script>
+  </body>
+</html>
